@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-225752-50EB-AnticompleteSetsOfLargeChromaticNumberInBoundedCliqueGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "548fd5c9f547751431b21ea83fa474bf43f366e5da10be18d99d5c213cf0223d",
+      "source": {
+        "revision": "1a720e465dd4a61efa1252331a391c97ed0a975b",
+        "path": "README.md",
+        "sha256": "3317dd790ae622f089fe2104e3f16df3b6d9e6360dbb366059de28b4c98dda99",
+        "authors": [
+          "M. El-Zahar",
+          "Paul Erdős"
+        ],
+        "locator": "El-Zahar and Erdős, page 295, Section 1, the question about two non-neighboring subgraphs with a prescribed chromatic number, and Section 2, the graph conventions.",
+        "prior_credit": "El-Zahar and Erdős prove the three-color case and credit Wagon’s result for the two-color case. Nguyen, Scott, and Seymour obtain one induced subgraph of large chromatic number and an anticomplete partner of large minimum degree."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every pair of positive integers $t,c$, does there exist a positive integer $d$ such that the following holds for every finite simple graph $G$? If $\\omega(G)<t$ and $\\chi(G)\\ge d$, then there are anticomplete vertex sets $A,B\\subseteq V(G)$ with $\\chi(G[A])\\ge c$ and $\\chi(G[B])\\ge c$. The threshold $d$ depends only on $t$ and $c$.",
+          "title": "El-Zahar and Erdős’s question on high-chromatic anticomplete sets in graphs of bounded clique number",
+          "value": "This formalization makes the uniform threshold explicit. Once the clique and color bounds are fixed, the same threshold must work for every finite graph. Each of the two induced subgraphs must attain the requested chromatic number."
+        },
+        "zh": {
+          "statement": "对任意正整数 $t,c$，是否存在正整数 $d$，使得对每个有限简单图 $G$，只要 $\\omega(G)<t$ 且 $\\chi(G)\\ge d$，就存在互不相邻的顶点集 $A,B\\subseteq V(G)$，满足 $\\chi(G[A])\\ge c$ 且 $\\chi(G[B])\\ge c$？门槛 $d$ 仅由 $t$ 和 $c$ 决定。",
+          "title": "El-Zahar 和 Erdős 关于团数有界图中互不相邻的高色数顶点集的问题",
+          "value": "这一形式化明确了色数门槛的统一性。给定团数上界和所求的色数后，同一个门槛须适用于所有有限图。两个诱导子图都须达到所求的色数。"
+        }
+      }
+    }
+  }
 }
